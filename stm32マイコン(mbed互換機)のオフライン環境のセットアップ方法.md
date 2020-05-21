@@ -16,7 +16,7 @@
 
 一番下の設定に次の1文を追加する。
 
- upload_protocol = mbed 
+ `upload_protocol = mbed` 
 
 これを追加しないとコンパイルが通らない(多分)
 
